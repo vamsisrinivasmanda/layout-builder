@@ -1,0 +1,39 @@
+
+.body-container {
+  display: flex;
+}
+.left-nav {
+  height: 500px;
+  width: 300px;
+  background-color: #e2e8f0;
+  text-align: left;
+  padding: 10px;
+}
+.content-card {
+  height: 500px;
+  width: 350px;
+  background-color: #f1f5f9;
+  text-align: left;
+  padding: 10px;
+}
+.right-nav {
+  height: 500px;
+  width: 300px;
+  background-color: #e2e8f0;
+  text-align: left;
+  padding: 10px;
+}
+.adbox-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.ad-box {
+  border: 1px solid black;
+  text-align: center;
+  padding: 5px;
+  height: 150px;
+  width: 150px;
+  margin-bottom: 10px;
+}

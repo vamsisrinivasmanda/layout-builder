@@ -1,0 +1,17 @@
+/* Write your CSS here */
+
+.controller-container {
+  background-color: #475569;
+  font-family: Roboto;
+  color: white;
+  height: 30%;
+  padding: 10px;
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.heading {
+  color: white;
+}
